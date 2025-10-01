@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>img/icons8_add_48px_2.png</file>
+        <file>img/icons8_bank_50px.png</file>
+        <file>img/icons8_gold_bars_32px.png</file>
+        <file>img/icons8_input_48px.png</file>
+        <file>img/icons8_output_48px.png</file>
+        <file>img/icons8_pay_date_50px.png</file>
+        <file>img/icons8_restore_window_64px.png</file>
+        <file>img/icons8_table_of_content_30px.png</file>
+        <file>img/icons8_how_many_quest_32px.png</file>
+        <file>img/icons8_how_many_quest_32px_1.png</file>
+        <file>img/icons8_how_many_quest_32px_2.png</file>
+        <file>img/icons8_money_26px.png</file>
+        <file>img/icons8_money_32px.png</file>
+        <file>img/icons8_money_32px_1.png</file>
+        <file>img/icons8_total_sales_24px.png</file>
+        <file>img/icons8_total_sales_24px_1.png</file>
+        <file>img/icons8_total_sales_24px_2.png</file>
+        <file>img/exit_30px.png</file>
+        <file>img/icons8_books_50px.png</file>
+        <file>img/icons8_reset_64px.png</file>
+    </qresource>
+</RCC>

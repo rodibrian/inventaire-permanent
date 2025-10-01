@@ -1,0 +1,94 @@
+===================================================
+        MANUEL D’UTILISATION – Gestion de Livres
+===================================================
+
+1. INFORMATIONS GÉNÉRALES
+--------------------------
+Nom de l’application : Gestion de Livres
+Version : v1.0
+Développé par : L3_MIA
+Description : 
+Cette application permet de gérer une bibliothèque de livres.
+Vous pouvez ajouter, modifier, supprimer et consulter les livres.
+Chaque livre contient les informations suivantes :
+- ID automatique
+- Nom du livre
+- Auteur
+- Catégorie
+- Date d’ajout
+
+---------------------------------------------------
+
+2. INSTALLATION
+----------------
+Prérequis :
+- Qt Creator (5.x ou 6.x recommandé)
+- Qt SQL module activé
+- SQLite (intégré avec Qt)
+
+Étapes :
+1. Ouvrir le projet dans Qt Creator.
+2. Compiler le projet en mode Release ou Debug.
+3. Copier la base de données "livres.db" dans le même dossier que l’exécutable généré.
+4. Lancer l’exécutable.
+
+---------------------------------------------------
+
+3. UTILISATION
+---------------
+L’interface comporte deux parties principales :
+- Ajout d’un nouveau livre
+- Liste des livres existants (avec modification/suppression)
+
+Fonctionnalités disponibles :
+1. **Ajouter un livre**
+   - Remplir les champs : Nom, Auteur, Date, Catégorie.
+   - Cliquer sur "Ajouter".
+   - Le livre apparaît dans la liste.
+
+2. **Consulter un livre**
+   - Sélectionner un livre dans la liste.
+   - Ses informations s’affichent dans les champs de droite.
+
+3. **Modifier un livre**
+   - Sélectionner un livre dans la liste.
+   - Modifier ses informations (Nom, Auteur, Catégorie).
+   - Cliquer sur "Modifier".
+
+4. **Supprimer un livre**
+   - Sélectionner un livre dans la liste.
+   - Cliquer sur "Supprimer".
+   - Le livre est retiré de la base.
+
+5. **À propos**
+   - Menu "Aide" → "À propos de l’application".
+   - Affiche les infos sur le projet.
+
+6. **Quitter**
+   - Menu "Fichier" → "Sortir".
+   - Ferme l’application.
+
+---------------------------------------------------
+
+4. BASE DE DONNÉES
+-------------------
+Nom du fichier : livres.db
+Table : livre
+Champs :
+- id (INTEGER PRIMARY KEY AUTOINCREMENT)
+- nom (TEXT)
+- auteur (TEXT)
+- categorie (TEXT)
+- dateAjout (TEXT)
+
+---------------------------------------------------
+
+5. REMARQUES
+-------------
+- Si la base "livres.db" est absente, l’application ne pourra pas charger les livres.
+- La date est enregistrée au format "YYYY-MM-DD".
+- L’ID est généré automatiquement par SQLite.
+
+===================================================
+           FIN DU MANUEL UTILISATEUR
+===================================================
